@@ -1,0 +1,17 @@
+{
+  "year": 2025,
+  "currency": "USD",
+  "monthly_categories": [
+    { "name": "Groceries", "budget": 400, "keywords": "groceries, supermarket, food shopping, farmers market" },
+    { "name": "Dining Out", "budget": 200, "keywords": "restaurants, coffee, takeout, delivery, lunch, dinner" },
+    { "name": "Transportation", "budget": 200, "keywords": "uber, lyft, gas, parking, bus, metro, train" },
+    { "name": "Subscriptions", "budget": 50, "keywords": "netflix, spotify, gym, apple, amazon prime, any recurring" },
+    { "name": "Health", "budget": 100, "keywords": "doctor, pharmacy, therapy, medication, gym" },
+    { "name": "Entertainment", "budget": 100, "keywords": "movies, concerts, games, hobbies, books" },
+    { "name": "Personal Care", "budget": 75, "keywords": "haircut, skincare, makeup, clothing" },
+    { "name": "Utilities", "budget": 150, "keywords": "electricity, water, internet, phone bill" },
+    { "name": "Extra", "budget": 200, "keywords": "anything that doesn't fit elsewhere" }
+  ],
+  "one_time_categories": {},
+  "income_sources": ["Salary", "Freelance", "Other Income"]
+}

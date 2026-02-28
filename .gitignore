@@ -1,0 +1,14 @@
+# Budget data (contains personal financial info)
+budget_tracker_*.xlsx
+
+# Generated agent instructions
+CLAUDE.md
+
+# Python
+__pycache__/
+*.pyc
+.env
+
+# OS
+.DS_Store
+Thumbs.db
